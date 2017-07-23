@@ -17,7 +17,7 @@ Don't forget to remove binding to the SVI git repository: `rm -Rf .git`
 Next steps:
 
 1. Copy app/config/config.php.dist to app/config/config.php. This file is main config of your project.
-2. Сopy app/config/paramenters.php.dist to app/config/parameters.php and make needed changes in new file: db config, mail, etc.<br/>
+2. Сopy app/config/parameters.php.dist to app/config/parameters.php and make needed changes in new file: db config, mail, etc.<br/>
 Don't forget to generate a key for encryption ("secret"), it's very important for security
 3. Copy app/config/bundles.php.dist to app/config/bundles.php. This file declares bundles which will be loaded and accessible in your project.
 4. chmod 777 for app/cache/
