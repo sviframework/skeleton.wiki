@@ -1,1 +1,1 @@
-Lets take the previous sample.
+Lets take the [previous sample](Templated-HTML5-Hello-World).
