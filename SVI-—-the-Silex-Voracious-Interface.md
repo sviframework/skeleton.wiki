@@ -26,4 +26,4 @@ Don't forget to generate a key for encryption ("secret"), it's very important fo
 7. cp web/files/.htaccess.dist to web/files/.htaccess (if you use nginx you know what to do)
 8. chmod 777 for web/files
 
-See https://github.com/shibaon/svi/wiki for Documentation and Samples.
+## Samples
