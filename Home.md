@@ -34,3 +34,4 @@ Don't forget to generate a key for encryption ("secret"), it's very important fo
 * [Simple Hello World](Simple-Hello-World)
 * [Templated HTML5 Hello World](Templated-HTML5-Hello-World)
 * [Using parameters in view templates](Using-parameters-in-view-templates)
+* [Using base parameters in controllers](Using-base-parameters-in-controllers)
