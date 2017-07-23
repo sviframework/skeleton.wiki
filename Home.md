@@ -32,3 +32,4 @@ Don't forget to generate a key for encryption ("secret"), it's very important fo
 
 ## Samples
 [Simple Hello World](Simple-Hello-World)
+[Templated HTML5 Hello World](Templated-HTML5-Hello-World)
