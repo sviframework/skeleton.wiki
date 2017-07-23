@@ -20,7 +20,7 @@ abstract class Controller extends \Svi\Base\Controller\Controller
 
 }
 ```
-
+## Changed: 
 And now the PromoController class have that implementation:
 
 #### Smpl/PromoBundle/Controller/PromoController.php
