@@ -68,3 +68,6 @@ class Bundle extends \Svi\Bundle
 
 }
 ```
+File "Smpl/PromoBundle/Bundle.php" is needed in additional description. There is getRoutes method which returns first parts of names of the Controller's names, and declares route names ('_front_page' as example), URI and methods (exclude Action parts of methods names).
+
+So, we maked the simple "Hello world" web-application using SVI.
