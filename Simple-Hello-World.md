@@ -13,7 +13,58 @@ What must we do to process "\" route? There are next steps:
 2. Create Controller directory in yor bundle direcory;
 3. Create Bundle php-class in your bundle directory;
 4. Implement action in your controller class and override getRoutes method in your bundle class;
-5. You should get next code:
+5. You should get next files and code:
 
+![](http://shibanov.com/files/uploaded_images/201707/screen123.jpg)
 
+#### app/config/bundles.php
 
+```<?php
+	return [
+		'Svi\Base\Bundle',
+		'Svi\Mail\Bundle',
+		'Svi\Crud\Bundle',
+		'Svi\File\Bundle',
+
+		'Smpl\PromoBundle\Bundle', // Добавляем новый бандл
+	];
+```
+#### Smpl/PromoBundle/Controller/PromoController.php
+
+```<?php
+
+namespace Smpl\PromoBundle\Controller;
+
+use Svi\Base\Controller\Controller;
+use Symfony\Component\HttpFoundation\Request;
+
+class PromoController extends Controller
+{
+
+	public function indexAction(Request $request)
+	{
+		return 'Hello world!';
+	}
+
+}
+```
+#### Smpl/PromoBundle/Bundle.php
+
+```<?php
+
+namespace Smpl\PromoBundle;
+
+class Bundle extends \Svi\Bundle
+{
+
+	public function getRoutes()
+	{
+		return [
+			'Promo' => [
+				'_front_page' => '/:index',
+			],
+		];
+	}
+
+}
+```
