@@ -91,3 +91,5 @@ Yes, now we use templates and it's inheritance (read more about twig [there](htt
 	Hello, world! Hehe!
 {% endblock %}
 ```
+
+Now we can use bundles and templates!
