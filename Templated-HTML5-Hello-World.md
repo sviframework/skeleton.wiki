@@ -1,0 +1,1 @@
+Using prevoius example of Hello World we can bulid templated Hello World based on HTML5 and twig.
