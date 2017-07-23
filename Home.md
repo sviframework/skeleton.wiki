@@ -6,4 +6,4 @@ SVI is the Silex Voracious Interface — interface to work with Silex, Symfony (
 
 **PHP >= 7** It's becouse, I repeat, we should use more comfortable and modern ways in programming.
 
-Other technologies is not important, becouse you can realise whatever you want using SVI!
+Type of **other technologies** is not important, becouse you can realise whatever you want using SVI!
