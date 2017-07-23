@@ -17,13 +17,13 @@ Don't forget to remove binding to the SVI git repository: `rm -Rf .git`
 Next steps:
 
 1. cd to your new project directory
-2. Copy app/config/config.php.dist to app/config/config.php. This file is main config of your project.
-3. Сopy app/config/parameters.php.dist to app/config/parameters.php and make needed changes in new file: db config, mail, etc.<br/>
+2. cp app/config/config.php.dist app/config/config.php #This file is main config of your project.
+3. cp app/config/parameters.php.dist app/config/parameters.php #and make needed changes in new file: db config, mail, etc.<br/>
 Don't forget to generate a key for encryption ("secret"), it's very important for security
-4. Copy app/config/bundles.php.dist to app/config/bundles.php. This file declares bundles which will be loaded and accessible in your project.
+4. cp app/config/bundles.php.dist to app/config/bundles.php #This file declares bundles which will be loaded and accessible in your project.
 5. chmod 777 for app/cache/
 6. chmod 777 for app/logs/
-7. cp web/.htaccess.dist to web/.htaccess (if you use nginx you know what to do)
+7. cp web/.htaccess.dist to web/.htaccess #(if you use nginx you know what to do)
 8. Do not forget to config nginx, if you use that, for file web/files/.htaccess
 9. chmod 777 for web/files
 10. cp composer.json.dist composer.json
