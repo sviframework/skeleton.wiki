@@ -26,7 +26,7 @@ What must we do to process "\" route? There are next steps:
 		'Svi\Crud\Bundle',
 		'Svi\File\Bundle',
 
-		'Smpl\PromoBundle\Bundle', // Добавляем новый бандл
+		'Smpl\PromoBundle\Bundle', // Ads new bundle
 	];
 ```
 #### Smpl/PromoBundle/Controller/PromoController.php
