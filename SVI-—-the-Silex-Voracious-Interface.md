@@ -24,7 +24,7 @@ Don't forget to generate a key for encryption ("secret"), it's very important fo
 5. chmod 777 for app/cache/
 6. chmod 777 for app/logs/
 7. cp web/.htaccess.dist to web/.htaccess (if you use nginx you know what to do)
-8. Do not firget to config nginx, if you use that, for file web/files/.htaccess
+8. Do not forget to config nginx, if you use that, for file web/files/.htaccess
 9. chmod 777 for web/files
 10. cp composer.json.dist composer.json
 11. wget https://getcomposer.org/composer.phar
