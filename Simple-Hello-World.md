@@ -1,4 +1,4 @@
-In this tutorial we'll make sample Hello World web-application.
+In this tutorial we'll make sample Hello World web application.
 
 So, after install SVI and successful configuring web-server we will got that:
 
