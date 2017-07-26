@@ -5,7 +5,7 @@ Now the structure of the code is looks more difficult:
 
 ![](http://shibanov.com/files/uploaded_images/201707/screen62343.jpg)
 
-## Added:
+## New Files:
 
 #### Smpl/BaseBundle/Bundle.php
 ```<?php
@@ -44,7 +44,7 @@ class Bundle extends \Svi\Bundle
 </html>
 ```
 
-## Changed:
+## Changed Files:
 
 #### app/config/bundles.php
 
@@ -78,7 +78,7 @@ class PromoController extends Controller
 
 }
 ```
-## Added:
+## New Files:
 
 #### Smpl/PromoBundle/Views/Promo/index.twig
 
