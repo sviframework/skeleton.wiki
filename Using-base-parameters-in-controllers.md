@@ -2,7 +2,7 @@ At this point we have an authorised user, and we must to welcome he/she. In this
 
 We add new abstract Controller class to the controller of BaseBundle, which will be the base for other class in our dependent controllers:
 
-## Added:
+## New Files:
 #### Smpl/BaseBundle/Controller/Controller.php
 ```<?php
 
