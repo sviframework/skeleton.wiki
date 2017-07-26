@@ -113,6 +113,20 @@ class Container extends \Svi\Base\Container
 
 ## Changed Files
 
+#### app/config/bundles.php
+``` <?php
+	return [
+		'Svi\Base\Bundle',
+		'Svi\Mail\Bundle',
+		'Svi\Crud\Bundle',
+		'Svi\File\Bundle',
+
+		'Smpl\BaseBundle\Bundle', // Our BASE bundle, ok
+		'Smpl\PromoBundle\Bundle', // Ads new bundle
+		'Smpl\DateTimeBundle\Bundle', // DateTimeBundle
+	];
+```
+
 #### Smpl/BaseBundle/Controller/Controller.php
 ```<?php
 
