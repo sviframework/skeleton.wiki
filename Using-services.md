@@ -146,7 +146,7 @@ abstract class Controller extends \Svi\Base\Controller\Controller
 		/**
 		 * In this place we have the right to use Singletone becouse Container do not must implements some logic,
 		 * but it must declare the methods, which we can use to get access to Bundles. So if we need use this Container
-		 * in other instance of application or other class, we need to declare new Container class, which will realize
+		 * in other instance of application or other class, we need to declare new Container class, which will implement
 		 * methods to get access of something new Bundles what we needs.
 		 *
 		 * Calling of the base __construct is not required, bun can be called if task require it
